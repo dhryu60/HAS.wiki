@@ -51,6 +51,9 @@
       * 우측 노드 패널 상단의 **`Output` 탭**을 클릭합니다.
       * `Output` 탭에서 전송한 JSON 데이터가 `body` 섹션에 포함되어 있는지 확인합니다. (예: `"body": {"command": "???"}` 또는 `"body": {"command": "침실 조명을 켜줘"}`)
 
+<img width="1908" height="965" alt="image" src="https://github.com/user-attachments/assets/05881977-f1ea-4f9e-bf83-c0aadb4425c9" />
+
+
 -----
 
 **Webhook Trigger 노드 설정 및 데이터 수신이 성공적으로 확인되었습니다.** 이제 다음 노드인 **Gemini LLM 노드**로 넘어갈 준비가 완료되었습니다.
