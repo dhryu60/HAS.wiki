@@ -68,12 +68,18 @@ Gemini가 특정 기기를 제어하려면, 해당 기기(엔티티)가 Home Ass
 1.  **설정** > **음성 어시스턴트** > **`Home Assistant ★`** 파이프라인 **편집** 화면으로 이동합니다.
 2.  화면 하단의 **'노출된 구성 요소'** 목록에서 제어하고자 하는 엔티티(예: `climate.거실_온도조절기` 또는 `light.침실_조명`)가 포함되어 있는지 확인합니다.
 
+
+<img width="445" height="512" alt="image" src="https://github.com/user-attachments/assets/3bf95177-a029-4eae-a04d-672b7baa2f56" />
+
 #### **[그림 5] Home Assistant Assist 파이프라인 관리 화면 (엔티티 노출 확인)**
 (사용자가 올린 이미지: `image_7a7a39.png`)
 
 ### 5. 최종 테스트 및 결과
 
 위의 모든 설정을 완료하고 **대화 에이전트**를 **Google AI Conversation**으로 변경한 후, Assist 창에서 한국어 명령을 시도하면 성공적으로 기기를 제어하고 맥락을 이해하는 것을 확인할 수 있습니다.
+
+
+<img width="354" height="353" alt="image" src="https://github.com/user-attachments/assets/5e67ab58-6190-4ce3-b492-20fa235516d8" />
 
 #### **[그림 6] 최종 연동 성공: 한국어 자연어 명령 및 맥락 인식을 통한 기기 제어 성공**
 (사용자가 올린 이미지: `image_7af21b.png`)
