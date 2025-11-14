@@ -12,6 +12,9 @@ Gemini 모델에 접근하기 위한 API 키를 [[Google AI Studio](https://ai.g
 #### 2.2 통합 설치
 Home Assistant **설정** > **기기 및 서비스** > **+ 통합 추가**에서 `Google Generative AI Conversation`을 검색하여 설치하고, 발급받은 API 키를 입력합니다.
 
+<img width="794" height="616" alt="image" src="https://github.com/user-attachments/assets/37baba98-3997-4efc-a2ce-7c91a7fe8514" />
+
+
 #### **[그림 1] Google Generative AI 통합 서비스 목록**
 (사용자가 올린 이미지: `image_79af07.png`)
 
@@ -21,6 +24,8 @@ Home Assistant **설정** > **기기 및 서비스** > **+ 통합 추가**에서
 
 1.  **설정** > **기기 및 서비스** > **Google Gemini 통합** 페이지로 이동합니다.
 2.  **Google AI Conversation (Conversation agent)** 항목의 오른쪽 **톱니바퀴 아이콘 (⚙️)**을 클릭하여 상세 설정 화면으로 진입합니다.
+
+<img width="341" height="369" alt="image" src="https://github.com/user-attachments/assets/24869936-745e-461e-8d32-c5f5bbb72e70" />
 
 #### **[그림 2] Google AI Conversation 상세 설정: Home Assistant 제어 권한(Assist) 부여**
 (사용자가 올린 이미지: `image_7a1f88.png`)
@@ -35,6 +40,9 @@ Home Assistant **설정** > **기기 및 서비스** > **+ 통합 추가**에서
 
 초기 설정에서 Gemini가 한국어를 이해하지 못하고 **Home Assistant의 제어 도구**를 호출하지 못했습니다.
 
+
+<img width="297" height="379" alt="image" src="https://github.com/user-attachments/assets/a4490931-8b3e-4b3b-8d7f-82f241b6bd22" />
+
 #### **[그림 3] 연동 초기 테스트: 대화 에이전트 미지정 또는 언어 설정 문제로 인한 명령 실패**
 (사용자가 올린 이미지: `image_7a095e.png` 또는 `image_7a149f.png`의 실패 화면 중 하나)
 
@@ -44,6 +52,8 @@ Home Assistant **설정** > **기기 및 서비스** > **+ 통합 추가**에서
 
 1.  **설정** > **음성 어시스턴트**로 이동합니다.
 2.  기존에 사용하던 **`Home Assistant ★`** 파이프라인 오른쪽 **점 세 개 메뉴 (⋮)**를 클릭하여 **`편집`**으로 진입합니다.
+
+
 
 #### **[그림 4] Assist 파이프라인 편집: '대화 에이전트' 설정 화면**
 (사용자가 올린 이미지: `image_7a88e4.png`)
