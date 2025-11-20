@@ -25,6 +25,9 @@ Node-RED 설치 후 `Start`를 눌러도 실행되지 않고 바로 꺼진다면
 4.  `credential_secret`에 임의의 비밀번호 입력 (필수).
 5.  재시작 후 우측 상단 `Web UI` 접속.
 
+<img width="795" height="456" alt="image" src="https://github.com/user-attachments/assets/2de10b25-0a5c-4454-aa95-c85717c0b8f2" />
+
+
 -----
 
 ## 3\. 전체 흐름도 (Flow Architecture)
@@ -67,6 +70,10 @@ Node-RED 설치 후 `Start`를 눌러도 실행되지 않고 바로 꺼진다면
 ```
 
 *(주의: `agent_id`는 본인의 HA 환경에 맞게 수정)*
+
+
+<img width="1165" height="402" alt="image" src="https://github.com/user-attachments/assets/3020ab1d-b351-4e62-b1e7-fb937d056030" />
+
 
 ### 4.2. 응답 파싱 및 에러 방지 (Function Node)
 
@@ -111,6 +118,10 @@ try {
     return null;
 }
 ````
+
+<img width="324" height="382" alt="image" src="https://github.com/user-attachments/assets/be95405a-62ae-4f3c-9e1d-1646ada7c1f6" />
+
+
 
 ### 4.3. 실제 기기 제어 (Action Node Target 설정)
 
@@ -244,6 +255,9 @@ Node-RED 최신 버전에서는 Entity ID 입력란이 사라지고 **Targets** 
     }
 ]
 ````
+
+<img width="1491" height="674" alt="image" src="https://github.com/user-attachments/assets/298c2c8a-300a-4b6f-955a-9069faf83e05" />
+
 
 ## 6\. 결론
 
