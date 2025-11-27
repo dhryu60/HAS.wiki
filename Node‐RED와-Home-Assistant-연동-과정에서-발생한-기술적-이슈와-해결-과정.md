@@ -6,7 +6,7 @@
 
 ---
 
-## 🔴 Issue 1. 치명적 서버 연결 실패 (Critical)
+## 🔴 치명적 서버 연결 실패 (Critical)
 
 ### 1. 현상 (Symptom)
 * Node-RED의 모든 Home Assistant 관련 노드(events: state, current state 등)가 작동을 멈춤.
@@ -33,27 +33,3 @@
 
 ---
 
-## 🟠 Issue 2. 데이터 타입 및 문법 오류 (Syntax)
-
-### 1. Change 노드 JSONata 오류
-* **현상:** `Invalid JSONata expression: Attempted to invoke a non-function` 오류 발생.
-* **원인:** `change` 노드의 값 설정(Set)을 **JSONata(`J:`)** 모드로 두고, JavaScript 함수인 **`Number()`**를 사용함.
-* **해결:** 입력 모드를 **JSONata(`J:`)**에서 **표현식/함수(`expression` 또는 `msg`)** 모드로 변경하여 JavaScript 문법이 동작하도록 수정.
-
-### 2. 알림 메시지 변수 미출력
-* **현상:** 휴대폰 알림에 변수 값이 아닌 **`{{payload}}`** 문자열이 그대로 출력됨.
-* **원인:** `notify` 노드의 `Data` 필드가 일반 문자열로 인식됨.
-* **해결:** `Data` 필드의 입력 유형을 **JSON**에서 **Expression(표현식)** 모드로 변경하여 `{{ }}` 템플릿 문법이 해석되도록 수정.
-
-### 3. Switch 노드 논리 오류
-* **현상:** 미세먼지 수치가 기준치(35)를 넘었는데도 경고 포트(Port 1)로 분기되지 않음.
-* **원인:** 센서에서 읽어온 값이 **문자열("43.0")**이라서 숫자 비교(> 35)가 실패함.
-* **해결:** `current state` 노드의 출력 속성을 **`entity state` + `as number`**로 설정하여 원천적으로 숫자 데이터를 내보내도록 수정.
-
----
-
-## 🟢 결론 및 배운 점 (Key Takeaways)
-
-1.  **오류 로그의 중요성:** 단순한 `Invalid server config` 메시지 뒤에 숨겨진 **`TypeError... split is not a function`** 로그가 라이브러리 자체의 결함을 가리키는 결정적 단서였다.
-2.  **팔레트 관리:** 연결 문제가 도저히 해결되지 않을 때는 설정 문제가 아니라 **노드 라이브러리(Palette) 자체의 버전 문제나 손상**을 의심하고 업데이트/재설치를 시도해야 한다.
-3.  **데이터 타입 엄수:** Node-RED에서 `switch`나 `change` 노드를 쓸 때는 데이터가 **문자열(String)인지 숫자(Number)인지** 명확히 구분해야 로직 오류를 막을 수 있다.
