@@ -34,7 +34,7 @@
     * "어두워서"라는 **조치에 대한 근거(Reasoning)**를 명확히 제시함.
     * 사용자가 별도의 명령(음성/앱 제어)을 하지 않아도 알아서 환경을 조성함.
 
-<img width="1000" height="914" alt="image" src="https://github.com/user-attachments/assets/fd2f780c-235d-42df-990b-a4fd59651710" />
+<img width="500" height="414" alt="image" src="https://github.com/user-attachments/assets/fd2f780c-235d-42df-990b-a4fd59651710" />
 
 
 ## 5. 성과 및 시사점 (Key Key Takeaways)
