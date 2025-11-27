@@ -1,5 +1,4 @@
 
-# 📝 [Troubleshooting Report] Node-RED & HA 연동 오류 및 해결 일지
 
 **일시:** 2025년 11월 27일
 **환경:** Home Assistant OS, Node-RED Add-on
