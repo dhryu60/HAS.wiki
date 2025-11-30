@@ -7,6 +7,8 @@
   * **목표:** 사용자가 창문을 열었을 때, 외부 미세먼지 농도를 즉시 분석하여 '나쁨' 수준일 경우 경고 알림을 보내고 공기청정기를 선제적으로 가동한다.
   * **핵심 가치:** 단순한 제어가 아닌, **외부 환경 데이터(API/센서)**와 **사용자 행동(창문 개방)**을 결합한 **예방적 AI 서비스** 구현.
 
+<img width="816" height="536" alt="Gemini_Generated_Image_xaol2cxaol2cxaol" src="https://github.com/user-attachments/assets/49c30063-6bbe-400f-b9e8-4bbba79bf115" />
+
 ## 2\. 시스템 로직 흐름 (Logic Flow)
 
 <img width="729" height="274" alt="image" src="https://github.com/user-attachments/assets/a1ae2a37-c34c-4821-a9ad-f007675e829e" />
