@@ -4,6 +4,9 @@
 * **검증 목표:** 사용자의 특정 행동(TV 시청)과 환경 조건(어두운 조도)을 결합하여, AI가 **'사용자의 휴식 의도(Intent)'**를 파악하고 능동적으로 실내 환경을 최적화하는지 검증.
 * **핵심 가치:** Proactive AI (선제적 대응), Context Awareness (맥락 인식).
 
+
+<img width="816" height="536" alt="Gemini_Generated_Image_n0xgyrn0xgyrn0xg" src="https://github.com/user-attachments/assets/d65a32f8-1af5-4a25-8426-d3f0de343e0e" />
+
 ## 2. 시스템 구성 (System Configuration)
 
 <img width="742" height="348" alt="image" src="https://github.com/user-attachments/assets/7259ae83-4aaa-4fa9-af7b-9e6bda0c0567" />
