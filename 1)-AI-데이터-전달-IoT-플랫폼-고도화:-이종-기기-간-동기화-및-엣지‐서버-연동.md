@@ -1,7 +1,7 @@
 
-<img width="1400" height="392" alt="KakaoTalk_20251128_222616305" src="https://github.com/user-attachments/assets/b467a2e1-fa17-4a9a-93f1-7c66e8ef8b60" />
+<img width="1400" height="592" alt="KakaoTalk_20251128_222616305" src="https://github.com/user-attachments/assets/b467a2e1-fa17-4a9a-93f1-7c66e8ef8b60" />
 
-
+---
 
 시스템 구성도(이미지)와 설명을 바탕으로, **'1) AI 데이터 전달 IoT 플랫폼 고도화'** 항목을 2차년도 연차보고서 양식에 맞춰 구체화했습니다.
 
