@@ -1,5 +1,5 @@
 
-<img width="2400" height="1792" alt="KakaoTalk_20251128_222616305" src="https://github.com/user-attachments/assets/b467a2e1-fa17-4a9a-93f1-7c66e8ef8b60" />
+<img width="1400" height="792" alt="KakaoTalk_20251128_222616305" src="https://github.com/user-attachments/assets/b467a2e1-fa17-4a9a-93f1-7c66e8ef8b60" />
 
 
 
