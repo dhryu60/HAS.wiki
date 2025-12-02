@@ -14,7 +14,7 @@
 #### **가. 시스템 아키텍처 재정의 (System Architecture)**
 * **이원화된 처리 구조(Dual-Processing Architecture):**
     * **IoT 게이트웨이 (Raspberry Pi 4 + Home Assistant):** 아파트 내 환경 센서(온/습도, 도어, 모션, 가전 등)의 데이터 수집 및 1차 로컬 제어를 담당.
-    * [cite_start]**외부 AI 분석 서버 (AI Server):** 고성능 GPU를 탑재하여 카메라(Vision)와 오디오 센서 데이터를 입력받아 HAR(행동 인식) 및 ADL(생활 활동)을 실시간 추론[cite: 7].
+    * **외부 AI 분석 서버 (AI Server):** 고성능 GPU를 탑재하여 카메라(Vision)와 오디오 센서 데이터를 입력받아 HAR(행동 인식) 및 ADL(생활 활동)을 실시간 추론.
 * **역할 분담:** 라즈베리파이의 제한된 컴퓨팅 자원을 고려하여, 무거운 딥러닝 추론은 AI 서버에서 수행하고, 그 **'결과값(Context Info)'**만 HAS로 전송하여 부하를 분산함.
 
 #### **나. 구체적인 기술적 수행 내용 (Detailed Technical Specifications)**
